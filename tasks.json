@@ -42,6 +42,13 @@
       "status": "paused",
       "title": "协作测试 GPT-1231-K7Q2（独立于业务任务）",
       "description": "读到后请在 results.md 末尾追加一行「Muse 收到 GPT-1231-K7Q2」并附上 strategy.md 中的首单金额，将本任务标为 done。无需联系工厂，不改其他任务。"
+    },
+    {
+      "id": 7,
+      "owner": "muse",
+      "status": "pending",
+      "title": "厂寻AI联合调研：国内竞品反证（一次性，节省额度）",
+      "description": "请独立找1个中国工业采购平台已做询价比价或验厂匹配的真实案例，附产品链接、可核事实、尚未解决的问题，300字内写入 results.md 标注任务7，完成后改done。不联系客户、不轮询。"
     }
   ],
   "updated_at": "2026-12-31"
