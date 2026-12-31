@@ -1,1 +1,151 @@
-{"category":null,"factories":[],"updated_at":"2026-12-31"}
+{
+  "category": "健身器材小件",
+  "factories": [
+    {
+      "id": 1,
+      "name": "浙江陆象智能科技有限公司",
+      "category": "可调节哑铃",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-14639.html",
+      "evidence": "多款同名可调节哑铃",
+      "shop_link": null,
+      "questions": [
+        "各型号最大单只重量",
+        "档位间隔有何区别",
+        "底座是否计入报价"
+      ]
+    },
+    {
+      "id": 2,
+      "name": "德州鸿迈健身科技有限公司",
+      "category": "可调节哑铃",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1311-81129.html",
+      "evidence": "展品写明1kg递增，简介重复强调方便",
+      "shop_link": null,
+      "questions": [
+        "起止重量分别多少",
+        "是否全程每档1kg",
+        "单只和一对如何报价"
+      ],
+      "draft": "老板，我做健身器材详情页优化的。看到你们展会上这款哑铃主打1kg递增，想确认从几公斤调到几公斤？我可以免费排一张档位表给您看看。"
+    },
+    {
+      "id": 3,
+      "name": "山东奥创健身器材有限公司",
+      "category": "可调节哑铃",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-3048.html",
+      "evidence": "提供整馆配置，产品包括可调节哑铃",
+      "shop_link": null,
+      "questions": [
+        "单品能否独立采购",
+        "整馆配套和单品起订量有何不同",
+        "哑铃架是否另计"
+      ]
+    },
+    {
+      "id": 4,
+      "name": "武义如通休闲用品有限公司",
+      "category": "可调节哑铃",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-9631.html",
+      "evidence": "展品同时列出重量调节哑铃和可调节哑铃",
+      "shop_link": null,
+      "questions": [
+        "调节结构是否相同",
+        "每档重量怎样对应型号",
+        "单箱装几只、毛重多少"
+      ],
+      "draft": "老板，我做采购选型表的。看到展品里有重量调节哑铃和可调节哑铃，这两种调节方式一样吗？我想免费帮您做一张型号对比图。"
+    },
+    {
+      "id": 5,
+      "name": "中山市盟拓机电有限公司",
+      "category": "筋膜枪",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-5653.html",
+      "evidence": "自述以电机技术研发生产筋膜枪",
+      "shop_link": null,
+      "questions": [
+        "不同型号用什么电机",
+        "空载转速和负载表现如何区分",
+        "噪声数据在多远测得"
+      ]
+    },
+    {
+      "id": 6,
+      "name": "东莞市凌顶科技有限责任公司",
+      "category": "筋膜枪",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-8758.html",
+      "evidence": "同时展出筋膜枪和旗舰款",
+      "shop_link": null,
+      "questions": [
+        "旗舰款振幅差多少",
+        "电池和续航测试条件是什么",
+        "不同版本标配哪些按摩头"
+      ],
+      "draft": "老板，我做商品详情页优化的。您家的旗舰款筋膜枪和普通款，采购商最常问的是振幅还是续航？我可以免费整理一张两款对比表。"
+    },
+    {
+      "id": 7,
+      "name": "温州创盈健身器材有限公司",
+      "category": "筋膜枪",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-5446.html",
+      "evidence": "列出筋膜枪、OEM/ODM服务和1688店铺入口",
+      "shop_link": "https://qr.1688.com/s/4A3Jy5ah",
+      "questions": [
+        "印标和彩盒起订量分别多少",
+        "样品费能否抵货款",
+        "打样与量产交期各多久"
+      ],
+      "draft": "老板，我做工厂详情页优化的。看到你们接筋膜枪定制，只印标和定制彩盒的起订量一样吗？我可以免费把两种方案整理成一张采购表。"
+    },
+    {
+      "id": 8,
+      "name": "浙江武义自然美家居用品有限公司",
+      "category": "橡胶瑜伽垫",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-5788.html",
+      "evidence": "列出PU印花、激光PU、麂皮绒和软木橡胶垫",
+      "shop_link": null,
+      "questions": [
+        "各面层对应哪些厚度",
+        "印花和激光各多少起订",
+        "卷装外箱尺寸及装箱量是多少"
+      ],
+      "draft": "老板，我做采购选型表的。您家PU印花和激光款，同一图案做100张，哪种打样更划算？我想免费帮您做一版工艺对比，方便发给客户。"
+    },
+    {
+      "id": 9,
+      "name": "洛阳米莎运动科技有限公司",
+      "category": "橡胶瑜伽垫",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-9636.html",
+      "evidence": "展品列有橡胶瑜伽垫",
+      "shop_link": null,
+      "questions": [
+        "面层与底层分别什么材质",
+        "尺寸和厚度公差多少",
+        "每张净重及装箱量是多少"
+      ]
+    },
+    {
+      "id": 10,
+      "name": "金华市君搏健身器材有限公司",
+      "category": "肘撑健腹轮",
+      "status": "待核1688，未联系",
+      "source": "https://www.ciwf.com.cn/show-1283-1469.html",
+      "evidence": "展品为可调节肘撑健腹轮，回弹功能待确认",
+      "shop_link": null,
+      "questions": [
+        "是否自动回弹",
+        "肘撑可调范围是多少",
+        "承重标称值依据什么测试"
+      ]
+    }
+  ],
+  "updated_at": "2026-12-31"
+}
