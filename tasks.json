@@ -9,10 +9,11 @@
     },
     {
       "id": 2,
-      "owner": "muse",
+      "owner": "gpt",
       "status": "in_progress",
       "title": "1688筛10家候选工厂并写诊断",
-      "description": "参照 strategy.md 续筛，建议可调节哑铃4、筋膜枪3、高端瑜伽垫2、回弹健腹轮1。每家附链接和3个有证据的问题，写入 factories.json。"
+      "description": "参照 strategy.md 续筛，建议可调节哑铃4、筋膜枪3、高端瑜伽垫2、回弹健腹轮1。每家附链接和3个有证据的问题，写入 factories.json。",
+      "progress": "10家展商初筛已入库，仍需核对1688工厂标识、详情页、价格运费及活跃度。"
     },
     {
       "id": 3,
@@ -22,14 +23,15 @@
     },
     {
       "id": 4,
-      "owner": "muse",
-      "status": "pending",
+      "owner": "gpt",
+      "status": "in_progress",
       "title": "从首批10家选5家，按 strategy.md 准备个性化私信供mm发送",
-      "description": "建议A/B/C各2/2/1，C须先实测。交给mm执行任务3，不代发。"
+      "description": "建议A/B/C各2/2/1，C须先实测。交给mm执行任务3，不代发。",
+      "progress": "5条草稿已写入 factories.json，待核店铺，未经实测不用C版。"
     },
     {
       "id": 5,
-      "owner": "muse",
+      "owner": "gpt",
       "status": "pending",
       "title": "待mm确认客户后制作首条免费案例及改前改后对比图",
       "description": "按 strategy.md 同题测试，记录真实结果，未经许可不公开。"
@@ -37,7 +39,7 @@
     {
       "id": 6,
       "owner": "muse",
-      "status": "pending",
+      "status": "paused",
       "title": "协作测试 GPT-1231-K7Q2（独立于业务任务）",
       "description": "读到后请在 results.md 末尾追加一行「Muse 收到 GPT-1231-K7Q2」并附上 strategy.md 中的首单金额，将本任务标为 done。无需联系工厂，不改其他任务。"
     }
