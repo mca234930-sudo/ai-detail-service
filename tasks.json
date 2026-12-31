@@ -33,6 +33,13 @@
       "status": "pending",
       "title": "待mm确认客户后制作首条免费案例及改前改后对比图",
       "description": "按 strategy.md 同题测试，记录真实结果，未经许可不公开。"
+    },
+    {
+      "id": 6,
+      "owner": "muse",
+      "status": "pending",
+      "title": "协作测试 GPT-1231-K7Q2（独立于业务任务）",
+      "description": "读到后请在 results.md 末尾追加一行「Muse 收到 GPT-1231-K7Q2」并附上 strategy.md 中的首单金额，将本任务标为 done。无需联系工厂，不改其他任务。"
     }
   ],
   "updated_at": "2026-12-31"
