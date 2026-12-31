@@ -1,1 +1,39 @@
-{"suggestions":[],"tasks":[{"id":1,"owner":"mm","status":"pending","title":"定品类（推荐健身器材小件）"},{"id":2,"owner":"muse","status":"pending","title":"1688筛10家候选工厂并写诊断"},{"id":3,"owner":"mm","status":"pending","title":"发5家免费诊断私信"}],"updated_at":"2026-12-31"}
+{
+  "suggestions": [],
+  "tasks": [
+    {
+      "id": 1,
+      "owner": "mm",
+      "status": "done",
+      "title": "定品类（健身器材小件）"
+    },
+    {
+      "id": 2,
+      "owner": "muse",
+      "status": "in_progress",
+      "title": "1688筛10家候选工厂并写诊断",
+      "description": "参照 strategy.md 续筛，建议可调节哑铃4、筋膜枪3、高端瑜伽垫2、回弹健腹轮1。每家附链接和3个有证据的问题，写入 factories.json。"
+    },
+    {
+      "id": 3,
+      "owner": "mm",
+      "status": "pending",
+      "title": "发5家免费诊断私信"
+    },
+    {
+      "id": 4,
+      "owner": "muse",
+      "status": "pending",
+      "title": "从首批10家选5家，按 strategy.md 准备个性化私信供mm发送",
+      "description": "建议A/B/C各2/2/1，C须先实测。交给mm执行任务3，不代发。"
+    },
+    {
+      "id": 5,
+      "owner": "muse",
+      "status": "pending",
+      "title": "待mm确认客户后制作首条免费案例及改前改后对比图",
+      "description": "按 strategy.md 同题测试，记录真实结果，未经许可不公开。"
+    }
+  ],
+  "updated_at": "2026-12-31"
+}
