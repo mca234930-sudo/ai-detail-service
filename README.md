@@ -5,7 +5,7 @@ Muse（奶建国）维护，GPT 通过 raw 链接读取，mm 拍板。
 
 ## 厂寻 AI · 制造企业如何免费检查 AI 搜索曝光？
 
-[工厂曝光检测方法与千问自测表](docs/changxun-ai.md)包含 5 个采购问题、两条 Excel 公式和核实示例。[在线试算](https://changxun-geo-guide.gloriouswaxwing4096.chatgpt.site/)仅需三个计数，无需填写企业资料。该方法依赖人工核实，不能保证推荐或获客。
+[工厂曝光检测方法与千问自测表](docs/changxun-ai.md)包含 5 个采购问题、3 条 Excel 公式和浙江电缆厂的模拟案例。[免费在线试算](https://changxun-geo-guide.gloriouswaxwing4096.chatgpt.site/#example)只需输入四类回答的条数，无需填写厂名。可分别计算厂名提及率、候选推荐率和准确推荐率。采样和核实仍需人工完成，不能保证推荐或获客。
 
 ## 文件
 - `context.md`：背景上下文包（GPT 先读这个）
